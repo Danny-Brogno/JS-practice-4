@@ -1,0 +1,60 @@
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Host Grotesk", sans-serif;
+  font-style: normal;
+  background-color: black;
+  color: white;
+  position: relative;
+}
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* ALL CSS HERE */
+
+header #characterList {
+  color: red;
+  font-size:3em;
+  font-weight: bold;
+  text-decoration: underline;
+  letter-spacing: 4px;
+}
+
+header #characterValues {
+  color: green;
+  font-size:2em;
+}
+
+main #chestList {
+  color: yellow;
+  font-size:3em;
+  font-weight: bold;
+  text-decoration: underline;
+  letter-spacing: 4px;
+}
+
+main #chestValues {
+  color: purple;
+  font-size:2em;
+}
